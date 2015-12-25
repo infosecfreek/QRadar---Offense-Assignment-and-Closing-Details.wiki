@@ -12,5 +12,10 @@ Open the file, change the x.x.x.x mentioned in it with Qradar console IP address
 
 Change the **"user1","user2","user3","user4"** mentioned in the code with all the users available in your console.
 
-some of the snapshot of the output once you deploys it on your console:
+**some of the snapshot of the output once you deploys it on your console:**
 
+![1](https://cloud.githubusercontent.com/assets/15055583/12003776/63e679ec-ab53-11e5-9ba6-dd3b2574397f.png)
+
+![3](https://cloud.githubusercontent.com/assets/15055583/12003953/83682416-ab5b-11e5-8e54-a53e544f2703.png)
+
+![2](https://cloud.githubusercontent.com/assets/15055583/12003909/194da184-ab59-11e5-8da6-1403e119abc6.png)
